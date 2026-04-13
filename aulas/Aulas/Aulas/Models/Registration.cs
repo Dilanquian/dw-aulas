@@ -3,5 +3,10 @@
     public class Registration{
 
 
+        public DateTime RegistrationDate {  get; set; }
+
+
+
+
     }
 }
