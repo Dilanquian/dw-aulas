@@ -8,8 +8,12 @@
 
         public DateTime RegistrationDate { get; set; }
 
-        public ICollection<Registration> Registrations { get; set; }
 
+
+
+        public ICollection<Registration> Registrations { get; set; } = new List<Registration>();
+
+       
 
 
     }
